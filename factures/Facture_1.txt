@@ -1,0 +1,6 @@
+Article		Quantite	Prix unitaire
+REF01		3		850.0
+
+--------------------------------------
+		Total :	2550.0
+
